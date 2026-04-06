@@ -1,0 +1,24 @@
+# Copy this file to application.properties and fill in your values
+
+# Application Name
+spring.application.name=finance-backend
+
+# MySQL Database Configuration
+spring.datasource.url=jdbc:mysql://localhost:3306/finance_db?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+spring.datasource.username=YOUR_MYSQL_USERNAME
+spring.datasource.password=YOUR_MYSQL_PASSWORD
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+# JPA/Hibernate Configuration
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=false
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQL8Dialect
+
+# JWT Configuration
+# Generate a secure Base64 key: https://www.base64encode.org/
+# Key must be at least 32 characters before encoding (256-bit minimum for HMAC-SHA256)
+app.jwt.secret=REPLACE_WITH_YOUR_BASE64_ENCODED_SECRET_KEY
+app.jwt.expiration=86400000
+
+# Server Port
+server.port=8080
